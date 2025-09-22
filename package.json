@@ -1,0 +1,28 @@
+{
+  "name": "experiment_elastic-synthetics-native-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-and-push": "playwright test && npx ts-node scripts/push-results-to-es.ts",
+    "test": "playwright test",
+    "push-results": "npx ts-node scripts/push-results-to-es.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2",
+    "appium": "^3.0.2",
+    "appium-uiautomator2-driver": "^5.0.3",
+    "typescript": "^5.9.2",
+    "webdriverio": "^9.19.2"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.19.1",
+    "dotenv": "^17.2.2",
+    "ts-node": "^10.9.2"
+  }
+}

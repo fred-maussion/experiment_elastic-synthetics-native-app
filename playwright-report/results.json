@@ -1,0 +1,212 @@
+{
+  "config": {
+    "configFile": "/Users/fmaussion/GitClone/Elastic/experiment_elastic-synthetics-native-app/playwright.config.ts",
+    "rootDir": "/Users/fmaussion/GitClone/Elastic/experiment_elastic-synthetics-native-app/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "playwright-report/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/fmaussion/GitClone/Elastic/experiment_elastic-synthetics-native-app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/fmaussion/GitClone/Elastic/experiment_elastic-synthetics-native-app/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Interact with ApiDemos app",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11373,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:44.182Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: Initiate new session using the WebDriver protocol\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:44.184Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97m@wdio/utils\u001b[39m: Connecting to existing driver at http://localhost:4723/\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:44.185Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:48.767Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m findElement(\"accessibility id\", \"Accessibility\")\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:48.768Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/element\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:48.768Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[33mDATA\u001b[39m { using: \u001b[32m'accessibility id'\u001b[39m, value: \u001b[32m'Accessibility'\u001b[39m }\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:49.618Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m {\n  \u001b[32m'element-6066-11e4-a52e-4f735466cecf'\u001b[39m: \u001b[32m'00000000-0000-0093-ffff-ffff0000000a'\u001b[39m,\n  ELEMENT: \u001b[32m'00000000-0000-0093-ffff-ffff0000000a'\u001b[39m\n}\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:49.621Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m elementClick(\"00000000-0000-0093-ffff-ffff0000000a\")\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:49.621Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/element/00000000-0000-0093-ffff-ffff0000000a/click\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.020Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m \u001b[1mnull\u001b[22m\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.021Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m findElement(\"accessibility id\", \"Accessibility Node Provider\")\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.021Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/element\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.021Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[33mDATA\u001b[39m { using: \u001b[32m'accessibility id'\u001b[39m, value: \u001b[32m'Accessibility Node Provider'\u001b[39m }\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.041Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m {\n  \u001b[32m'element-6066-11e4-a52e-4f735466cecf'\u001b[39m: \u001b[32m'00000000-0000-0094-ffff-ffff0000001f'\u001b[39m,\n  ELEMENT: \u001b[32m'00000000-0000-0094-ffff-ffff0000001f'\u001b[39m\n}\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.043Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m elementClick(\"00000000-0000-0094-ffff-ffff0000001f\")\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:51.043Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/element/00000000-0000-0094-ffff-ffff0000001f/click\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:52.283Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m \u001b[1mnull\u001b[22m\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:52.283Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m back()\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:52.284Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/back\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:52.894Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m \u001b[1mnull\u001b[22m\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:52.894Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m back()\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:52.894Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/back\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.476Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m \u001b[1mnull\u001b[22m\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.476Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m findElement(\"accessibility id\", \"App\")\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.476Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/element\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.476Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[33mDATA\u001b[39m { using: \u001b[32m'accessibility id'\u001b[39m, value: \u001b[32m'App'\u001b[39m }\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.496Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m {\n  \u001b[32m'element-6066-11e4-a52e-4f735466cecf'\u001b[39m: \u001b[32m'00000000-0000-0093-ffff-ffff0000000c'\u001b[39m,\n  ELEMENT: \u001b[32m'00000000-0000-0093-ffff-ffff0000000c'\u001b[39m\n}\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.497Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m elementClick(\"00000000-0000-0093-ffff-ffff0000000c\")\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:53.497Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [POST] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9/element/00000000-0000-0093-ffff-ffff0000000c/click\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:54.766Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m \u001b[1mnull\u001b[22m\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:54.767Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[35mCOMMAND\u001b[39m deleteSession()\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:54.767Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: [DELETE] http://localhost:4723/session/cfbe59d6-ce53-4c41-b0d8-6bc00921f4f9\n"
+                    },
+                    {
+                      "text": "\u001b[90m2025-09-19T22:49:55.257Z\u001b[39m \u001b[96mINFO\u001b[39m \u001b[97mwebdriver\u001b[39m: \u001b[36mRESULT\u001b[39m \u001b[1mnull\u001b[22m\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-09-19T22:49:43.877Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-c6ae3b93ca9c2c33333f",
+          "file": "login.spec.ts",
+          "line": 5,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-19T22:49:43.499Z",
+    "duration": 11775.556,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
