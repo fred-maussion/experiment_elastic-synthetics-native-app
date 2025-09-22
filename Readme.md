@@ -57,6 +57,13 @@ npm install --save-dev @playwright/test appium webdriverio
 npx appium driver install uiautomator2 xcuitest
 ```
 
+### Optional: Install Appium Inspector plugin for server-side usage
+
+```bash
+npm install appium-inspector-plugin
+npx appium plugin install --source=npm appium-inspector-plugin
+```
+
 ⚠️ You also need to initialize TypeScript for this project:
 
 ```bash
@@ -170,6 +177,61 @@ npx playwright show-report
 
 Upon test completion, a `results.json` file is generated. You can push it to Elasticsearch using the included script.  
 If you want to analyze the results within Kibana, you can import the dashboard located in this repository.
+
+## 🕵️ Appium Inspector & Test Recording
+
+> Note: If you want to use the Appium Inspector directly via the Appium server UI (e.g. through `http://localhost:4723/inspector`), you must install the `appium-inspector-plugin` as described in the installation section.
+
+You can use **Appium Inspector** to visually inspect and record interactions with your Android app.
+
+### 1️⃣ Install Appium Inspector
+
+Download the official Appium Inspector from the GitHub releases:
+
+👉 https://github.com/appium/appium-inspector/releases
+
+Install it for your OS (macOS, Windows, or Linux).
+
+### 2️⃣ Configure Appium Inspector (WebdriverIO Mode)
+
+Once installed, open Appium Inspector and configure the session as follows:
+
+- **Remote Host**: `127.0.0.1`
+- **Remote Port**: `4723`
+- **Remote Path**: `/`
+- **Automation Name**: `UIAutomator2`
+- **Platform Name**: `Android`
+- **Device Name**: `emulator-5554` (or the name shown in `adb devices`)
+- **App**: Absolute path to your downloaded `apidemos.apk`
+
+Example capabilities JSON:
+
+```json
+{
+  "platformName": "Android",
+  "appium:deviceName": "emulator-5554",
+  "appium:automationName": "UIAutomator2",
+  "appium:app": "/absolute/path/to/apidemos.apk"
+}
+```
+
+> Ensure that the emulator is running and the Appium server is started via `npx appium`.
+
+Once configured, click **Start Session**. While being connected to the Appium server, you can now click on the '+' button to Tap over the mobile phone screen. Finally go to the recorder tab and select the "JS - WebdriverIO" output type and hit record button at the top and make your test scenario.
+
+You can now inspect elements and use the **Recorder** tab to generate WebdriverIO-compatible test code.
+
+![Appium Inspector](docs/experiment_elastic-synthetics-native-app-2.png)
+
+### 3️⃣ Reuse the Recorded Code
+
+Once you've recorded your test:
+
+- Click **Code Editor > Copy to Clipboard**
+- Save the code to a new `.spec.ts` file in the `tests/` folder of your project
+- Adapt the test structure to match Playwright test runner expectations
+
+You now have a full test case ready to be run, pushed to Elasticsearch, and analyzed via Kibana.
 
 ## 🧪 Running Tests and Pushing Results
 
